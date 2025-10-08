@@ -1,0 +1,18 @@
+2025-09-18 14:56:33,853 - BEGIN (implicit)
+2025-09-18 14:56:33,854 - PRAGMA main.table_info("student")
+2025-09-18 14:56:33,854 - [raw sql] ()
+2025-09-18 14:56:33,855 - PRAGMA temp.table_info("student")
+2025-09-18 14:56:33,855 - [raw sql] ()
+2025-09-18 14:56:33,857 - 
+CREATE TABLE student (
+	id INTEGER NOT NULL, 
+	name VARCHAR NOT NULL, 
+	age INTEGER NOT NULL, 
+	email VARCHAR NOT NULL, 
+	grades VARCHAR NOT NULL, 
+	PRIMARY KEY (id)
+)
+
+
+2025-09-18 14:56:33,857 - [no key 0.00030s] ()
+2025-09-18 14:56:33,861 - COMMIT
